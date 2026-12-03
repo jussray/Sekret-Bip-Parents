@@ -1,6 +1,6 @@
 # Se’kret Bip Parent Front Door — public-entry contract
 
-The public parent hostname **must only show a welcome page with Create Parent Account and Sign In links**. Do not render or initialize Parent Room, Pages, Coach, Bridge, Circle, private records, journal editors or prompt kits before account access.
+The public parent hostname **must only show a welcome page with Create Parent Account and Sign In links**. Static privacy and safety, support, and account-deletion guidance may be linked from the footer; they do not collect data or submit a request. The privacy overview is not a legal privacy policy. Do not render or initialize Parent Room, Pages, Coach, Bridge, Circle, private records, journal editors or prompt kits before account access.
 
 The existing user-approved full parent features and original public portal were not removed: exact prior public blobs are saved in \`historical-parent-portal-20261022/\` on this production branch. A broader pinned parent source export remains in the separate draft PR #6.
 
