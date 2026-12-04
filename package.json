@@ -8,7 +8,8 @@
     "build": "node scripts/build.mjs",
     "test": "node --test tests/*.test.mjs",
     "check": "npm run guard:source && npm run test && npm run build",
-    "guard:source": "node scripts/source-guard.mjs"
+    "guard:source": "node scripts/source-guard.mjs",
+    "build:pages": "npm run check"
   },
   "engines": {
     "node": ">=20"
