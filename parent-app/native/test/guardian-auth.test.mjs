@@ -118,3 +118,10 @@ test('verification review has an explicit setup handoff, never a local approval 
   assert.match(source, /onRefresh/);
   assert.doesNotMatch(source, /setDecision\(\{\s*kind:\s*['"]guardian['"]/);
 });
+
+test('separate public Cloudflare build stays welcome-only', () => {
+  const build = read('../../scripts/build.mjs');
+  assert.match(build, /PUBLIC_FRONT_DOOR_FILES/);
+  const html = read('../../public/index.html');
+  assert.doesNotMatch(html, /<script\b|data-topic=|reflection-input/);
+});

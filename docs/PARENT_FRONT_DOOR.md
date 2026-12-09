@@ -19,3 +19,7 @@ These go to **existing shared Se’kret Bip parent-side account routes** at the 
 - Protect this behavior with \`npm run check\`. No public account data, registration form, cookies, tracking, or submissions.
 - Preserve all earlier app sources; never silently delete or replace their historical blobs.
 - On a future authenticated parent app, grant routes **only** after verified session, guardian role and child-controlled item-specific authorization; hiding feature buttons is not sufficient.
+
+## Preserved modules and build evidence
+
+Both parent hostnames must remain welcome-only before authentication. The archived portal variants in `preserved/` and reusable modules in `public/features/` are excluded from the public build. `dist/build-info.json` fingerprints the allowlisted artifact and source SHA. Private Bridge, Circle and account-linked content remain subject to server-owned verification and consent; a successful static build does not establish backend authorization.

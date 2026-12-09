@@ -40,3 +40,16 @@ For visual inspection build first, then serve `dist/` (e.g. `python3 -m http.ser
 The parent product/runtime is owned here. **The canonical shared backend remains `jussray/Sekret-Bip`**: Supabase schema, migrations, RLS, auth authority, and cross-product RPCs are repaired and proven there first. This repo consumes those contracts and must not create a shadow backend or active migration lane.
 
 Source exported from Main Bip may be preserved here with provenance and adapted into parent-specific UI/runtime code. Exported SQL remains evidence only. See `docs/SHARED_BACKEND_AUTHORITY.md`.
+
+## Preserved parent modules and source guard
+
+The existing review branch preserves Conversation Kits and Parent Reflections in `public/features/` and five pinned native feature copies under `parent-app/src/features/`, with thin adapters under `parent-app/src/screens/`. These are source-only and excluded from the public build. The independent preview lives under `parent-app/native/`; guardian checks and canonical Main Bip backend contracts remain authoritative.
+
+The 133 protected source blobs in `guard/source-lock.json` are verified by the source guard. No automatic regeneration or release approval is implied by a passing guard.
+
+```bash
+npm run guard:source
+npm run check
+```
+
+See [Sauce Guard](docs/SAUCE_GUARD.md) and [feature boundaries](docs/PARENT_FEATURE_BOUNDARIES.md). Proposed SQL in `security/` is review-only; no migrations are applied from this repository.

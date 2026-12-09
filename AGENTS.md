@@ -28,3 +28,7 @@ never parked as a report. Never merge over a blocked mandatory gate or a
 red exact head. A credential- or founder-gated red gets a full diagnosis
 plus the one unblocking action named — never silence, never a faked fix.
 Full charter: `.github/agents/reds-implant.agent.md`.
+
+## Sauce Guard (source preservation)
+
+Run `npm run guard:source` before and after edits. `guard/source-lock.json` pins source snapshots; never auto-regenerate its hashes, delete archived parent screens, or move teen data into public features. Modify only active public/native feature code or reviewed adapters; consult `docs/SAUCE_GUARD.md` and the updated `README.md`. Guard failures are blockers for review, not permissions to overwrite files.
