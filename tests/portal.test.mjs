@@ -19,9 +19,9 @@ test('public entry is parent front door only, with both account choices', async 
 test('public JS contains no app functionality; original app is archived', async () => {
   const js = await read('public/app.js');
   assert.doesNotMatch(js, /getElementById|querySelector|addEventListener|fetch\s*\(|supabase|localStorage|sessionStorage|clipboard|AsyncStorage/);
-  const original = await read('preserved/live-portal-20261022/app.js');
+  const original = await read('historical-parent-portal-20261022/app.js');
   assert.match(original, /data-topic/);
-  const oldHtml = await read('preserved/live-portal-20261022/index.html');
+  const oldHtml = await read('historical-parent-portal-20261022/index.html');
   assert.match(oldHtml, /Conversation kits/);
 });
 test('headers protect front door, styling is responsive, build still works', async () => {

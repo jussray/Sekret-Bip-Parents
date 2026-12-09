@@ -1,9 +1,25 @@
-# Parent front door — enforced public entry
+# Se’kret Bip Parent Front Door — public-entry contract
 
-Before verified account access, both parent.sekretbip.net and parents.sekretbip.net must serve **only a welcome screen, Create Parent Account, and Sign In**. Private Room, Pages, Coach, Bridge and Circle must not be visible or packaged on the public site.
+The public parent hostname **must only show a welcome page with Create Parent Account and Sign In links**. Do not render or initialize Parent Room, Pages, Coach, Bridge, Circle, private records, journal editors or prompt kits before account access.
 
-The signup and login actions open the existing Se’kret Bip parent account routes at app.sekretbip.net/signup?side=parent and app.sekretbip.net/login?side=parent. This does not mean the standalone parent domain has completed identity integration.
+The existing user-approved full parent features and original public portal were not removed: exact prior public blobs are saved in \`historical-parent-portal-20261022/\` on this production branch. A broader pinned parent source export remains in the separate draft PR #6.
 
-The public Pages build now allowlists index.html, styles.css, an inert app.js, 404.html and _headers only. The original parent app's modular features remain preserved at public/features/ in the repository but are **excluded from deployment**. Original pre-correction portal sources are stored in preserved/live-portal-20261022/ and historical-parent-portal-20261022/. Nothing private unlocks until server-side guardian authorization, recipient-specific teen grants and revocation checks pass.
+## Account links
 
-CI must validate exact build output. No future public release may reinstate app screens before authentication.
+- Create Parent Account: https://app.sekretbip.net/signup?side=parent
+- Sign In: https://app.sekretbip.net/login?side=parent
+
+These go to **existing shared Se’kret Bip parent-side account routes** at the teen-app host, verified from the canonical Expo Router source. They do not mean the standalone parent host already has authentication. Server-side guardian verification and recipient-specific teen consent are still required before any private parent feature unlocks.
+
+## Rules
+
+- Public \`public/index.html\` is presentation and navigation links only.
+- \`public/app.js\` is an inert placeholder; no JavaScript app state is initialized.
+- Public \`public/styles.css\` is for the front-door page only.
+- Protect this behavior with \`npm run check\`. No public account data, registration form, cookies, tracking, or submissions.
+- Preserve all earlier app sources; never silently delete or replace their historical blobs.
+- On a future authenticated parent app, grant routes **only** after verified session, guardian role and child-controlled item-specific authorization; hiding feature buttons is not sufficient.
+
+## Preserved modules and build evidence
+
+Both parent hostnames must remain welcome-only before authentication. The archived portal variants in `preserved/` and reusable modules in `public/features/` are excluded from the public build. `dist/build-info.json` fingerprints the allowlisted artifact and source SHA. Private Bridge, Circle and account-linked content remain subject to server-owned verification and consent; a successful static build does not establish backend authorization.
