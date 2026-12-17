@@ -14,3 +14,14 @@ test('Pages production build explicitly excludes app features', () => {
   assert.match(html, /Create Parent Account/);
   assert.match(html, /I already have an account/);
 });
+
+test('public Parent Side names the observed plural domain without rewiring account links', () => {
+  const html = read('public/index.html');
+  assert.deepEqual([...html.matchAll(/<link rel="canonical" href="([^"]+)">/g)].map(match => match[1]),
+    ['https://parents.sekretbip.net/']);
+  for (const action of ['signup', 'login']) {
+    const target = new URL('https://app.sekretbip.net/' + action + '?side=parent');
+    assert.ok(html.includes('href="' + target.href + '"'), action + ' stays on the existing parent account path');
+  }
+  assert.match(read('docs/PARENT_DOMAIN.md'), /Canonical public welcome: .*parents\.sekretbip\.net/);
+});

@@ -1,6 +1,6 @@
 # Se’kret Bip — Parent Side
 
-**Dedicated parent-side repository** for Se’kret Bip. Its intended custom domain is **https://parent.sekretbip.net**.
+**Dedicated parent-side repository** for Se’kret Bip. Its public welcome is **https://parents.sekretbip.net/**. The singular `parent.sekretbip.net` redirects there.
 
 This repo supersedes its old legacy-archive designation **for new parent-only development** while retaining the original source under `legacy/` and keeping `app.js`, `screens`, and old guidance unchanged for historical reference.
 
@@ -29,7 +29,7 @@ For visual inspection build first, then serve `dist/` (e.g. `python3 -m http.ser
 - Project (planned): `sekret-bip-parents`.
 - Build command: `npm run build:pages`.
 - Build output directory: `dist`. Verify the actual Cloudflare project configuration separately before release.
-- Custom domain: `parent.sekretbip.net` after deployment verification.
+- Public canonical domain: `parents.sekretbip.net`. Verify provider ownership and the exact deployed commit separately before release.
 
 ## Privacy and completion gates
 
