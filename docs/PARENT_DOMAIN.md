@@ -1,5 +1,12 @@
 # Parent live-domain delivery contract
 
+Current HTTP observation (2026-12-17):
+- Canonical public welcome: `https://parents.sekretbip.net/` (HTTP 200).
+- Historical singular hostname `https://parent.sekretbip.net/` redirects to the plural hostname (HTTP 302). Do not repoint either as part of a source-only repair.
+- The welcome page links to the existing parent-mode account entry on `app.sekretbip.net`. HTTP reachability and links are not signed-in Parent Window, family data access, or exact deployed-commit proof.
+
+## Historical October 2026 plan (not current routing instructions)
+
 Intended production hostname: `parent.sekretbip.net` under the existing `sekretbip.net` Cloudflare zone.
 
 Observed on 2026-10-22: the DNS CNAME for `parent.sekretbip.net` points to `parent` (not to a verified parent application); the existing Pages project `sekret-bip` serves other hostnames and is **not** a substitute for a parent deployment. Do not change existing teen-app, API, or other records.
