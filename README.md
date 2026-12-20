@@ -1,5 +1,12 @@
 # Se’kret Bip — Parent Side
 
+## Current evidence snapshot — 2026-12-20
+
+**Current main:** `491d01b5bd454aacf6b917deb0eb45adb8fe05e4`.
+
+The exact-main Parent entry, Parent Portal and Sauce Guard source-preservation workflows passed. This repository's verified public scope is the welcome-only parent front door and source-preserved parent modules. It is **not yet the full authenticated Parent Window**: parent identity, teen invitation verification, item-level consent, server-side RLS, signed media, moderation and revocation remain release gates. A green source/portal check does not prove live linking or access to family records.
+
+
 **Dedicated parent-side repository** for Se’kret Bip. Its public welcome is **https://parents.sekretbip.net/**. The singular `parent.sekretbip.net` redirects there.
 
 This repo supersedes its old legacy-archive designation **for new parent-only development** while retaining the original source under `legacy/` and keeping `app.js`, `screens`, and old guidance unchanged for historical reference.
