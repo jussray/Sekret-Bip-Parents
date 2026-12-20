@@ -2,7 +2,7 @@
 
 ## Current evidence snapshot — 2026-12-20
 
-**Current main:** `491d01b5bd454aacf6b917deb0eb45adb8fe05e4`.
+**Application-code commit audited:** `491d01b5bd454aacf6b917deb0eb45adb8fe05e4`. This README status addition is documentation-only.
 
 The exact-main Parent entry, Parent Portal and Sauce Guard source-preservation workflows passed. This repository's verified public scope is the welcome-only parent front door and source-preserved parent modules. It is **not yet the full authenticated Parent Window**: parent identity, teen invitation verification, item-level consent, server-side RLS, signed media, moderation and revocation remain release gates. A green source/portal check does not prove live linking or access to family records.
 
