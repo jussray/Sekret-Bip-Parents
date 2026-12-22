@@ -1,5 +1,13 @@
 export const palette = {
-  bg: '#090817', surface: '#292044', border: '#6f608a',
-  text: '#fff8ff', muted: '#d0bddb', glow: '#eed1ff',
-  pink: '#ffcaed', lavender: '#a183d8',
+  bg: '#05030F',
+  surface: '#120927',
+  surfaceRaised: '#1A1033',
+  border: 'rgba(220,203,255,0.24)',
+  text: '#FFFFFF',
+  muted: '#C9BDDF',
+  glow: '#D6C8FF',
+  violet: '#744DFF',
+  orchid: '#A764FF',
+  pink: '#ED63CE',
+  blue: '#5A7DFF',
 } as const;
